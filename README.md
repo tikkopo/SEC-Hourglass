@@ -336,3 +336,9 @@ Loading weights: 100%|███████████████████�
 * **Ужала базис:** вырастила **13 смысловых Крыш** вместо 20 полных векторов, а остальные 7 объектов собрала как лёгкие рецепты-ссылки (**экономия 34.3% памяти** уже на малом наборе).
 * **Отсеяла балласт:** при поиске **в среднем 58.0% базы (от 40% до 70%) даже не проверялось** — отсекалось по штрих-коду на входе.
 * **Сохранила 100% точность (5/5 попаданий Top-1)** — даже тогда, когда мы **вообще удалили оригинальные векторы** и на лету «скомпилировали» их заново из смысловых рецептов!
+
+---
+
+## Next Breakthrough: SEC-Teleport (v2.0)
+See how a `3.7 KB` `.sec` experience capsule extracted from **`Qwen3-4B` (`2560D`)** is plugged into an incompatible **`SmolLM2-135M` (`576D`)** model with **zero gradient training** in the companion repository:
+👉 **[SEC-Teleport: Zero-Shot Cross-Architecture Experience Teleportation](https://github.com/tikkopo)**
