@@ -341,4 +341,4 @@ Loading weights: 100%|███████████████████�
 
 ## Next Breakthrough: SEC-Teleport (v2.0)
 See how a `3.7 KB` `.sec` experience capsule extracted from **`Qwen3-4B` (`2560D`)** is plugged into an incompatible **`SmolLM2-135M` (`576D`)** model with **zero gradient training** in the companion repository:
-👉 **[SEC-Teleport: Zero-Shot Cross-Architecture Experience Teleportation](https://github.com/tikkopo)**
+👉 **[SEC-Teleport: Zero-Shot Cross-Architecture Experience Teleportation](https://github.com/tikkopo/SEC-Teleport)**
