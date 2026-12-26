@@ -349,7 +349,7 @@ See how a `3.7 KB` `.sec` experience capsule extracted from **`Qwen3-4B` (`2560D
 
 © 2026 Alexander Yu. Guzhov (Angarsk, Russia). All rights reserved.
 
-The architecture, terminology (*SEC-Hourglass*, *Semantic Fusion Lines $L_s$*, *Detector Roofs*, *Recipes for Meaning*, *Barcode Addressing*), and source code (`SEC_v1_5_Demo.py`) in this repository are provided strictly for **academic review, educational study, and non-commercial local benchmarking**.
+The architecture, terminology (*SEC-Hourglass*, *Semantic Fusion Lines* $L_s$, *Detector Roofs*, *Recipes for Meaning*, *Barcode Addressing*), and source code (`SEC_v1_5_Demo.py`) in this repository are provided strictly for **academic review, educational study, and non-commercial local benchmarking**.
 
 * **Commercial Use Prohibited Without License:** Any commercial deployment, integration into proprietary software/services, or derivative commercial licensing requires prior written permission and a non-exclusive/commercial license agreement from the author.
 * **Next-Generation Production Architecture:** For streaming KV-cache offloading and **13.3x TTFT acceleration** on larger models (`Qwen3-4B+`), see the companion repository: [SEC-KV-Navigator](https://github.com/tikkopo/SEC-KV-Navigator).
@@ -360,7 +360,7 @@ The architecture, terminology (*SEC-Hourglass*, *Semantic Fusion Lines $L_s$*, *
 
 © 2026 Гужов Александр Юрьевич (г. Ангарск, Россия). Все права защищены.
 
-Архитектура, терминология (*SEC-Hourglass / Дом Смыслов*, *Линии сращивания смыслов $L_s$*, *Крыши-детекторы*, *Рецепты Смыслов*, *Штрих-кодовая адресация*) и исходный код (`SEC_v1_5_Demo.py`), представленные в данном репозитории, опубликованы исключительно для **научного ознакомления, изучения и некоммерческого тестирования**.
+Архитектура, терминология (*SEC-Hourglass / Дом Смыслов*, *Линии сращивания смыслов* $L_s$, *Крыши-детекторы*, *Рецепты Смыслов*, *Штрих-кодовая адресация*) и исходный код (`SEC_v1_5_Demo.py`), представленные в данном репозитории, опубликованы исключительно для **научного ознакомления, изучения и некоммерческого тестирования**.
 
 * **Запрет коммерческого использования без соглашения:** любое коммерческое внедрение, интеграция в проприетарные продукты/сервисы или сублицензирование допускаются только на основании предварительного письменного соглашения с автором (неисключительные / коммерческие права).
 * **Развитие архитектуры (v3.0):** потоковый KV-кэш и **ускорение TTFT в 13.3 раза** на моделях класса `Qwen3-4B+` представлены в репозитории [SEC-KV-Navigator](https://github.com/tikkopo/SEC-KV-Navigator).
