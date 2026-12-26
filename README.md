@@ -1,4 +1,6 @@
 # House of Meanings / SEC v1.5 (Smart Evolutionary Cache)
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25645792)
+
 **An architecture for self-evolving semantic memory, barcode filtering, and recipe compilation on top of language models without retraining their weights.**
 
 * **Author of the concept and architecture:** Alexander Yu. Guzhov (Angarsk, Russia), 2026.
