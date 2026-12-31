@@ -12,6 +12,7 @@
 * **Semantic Fusion Lines ($L_s$):** Direct resonant bridges linking a physical or semantic property in World A with its dedicated expert "apartment" (normalized basis vector) in World B. When a signal matches an $L_s$ line, the system routes it instantly without brute-force recomputation.
 * **Roofs & Dwellings:** **Dwellings** are the heavy original data blocks stored untouched at their addresses. **Roofs** are ultra-lightweight detector vectors ($L_s$) holding only a pure property and the address list of matching dwellings.
 * **Barcode (`█░░██░`) & Recipe Compiler:** A query lights up resonant Roofs into a binary **barcode** to skip irrelevant storage. New thoughts that can be assembled from existing Roofs are stored as compact weighted **recipes** (e.g., `0.54*Ls_5 + 0.25*Ls_6`) with zero new weights allocated; genuinely novel phenomena trigger **"Surprise!"** and grow a new $L_s$ Roof from the pure orthogonal residual.
+* deciphering of an abbreviation. **Smart Evolutionary Cash (SEC)**, abbreviation is written in Russian **Умно-Эволюционный Кэш (УЭК)** 
 
 ---
 
